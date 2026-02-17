@@ -1,0 +1,36 @@
+{
+  "name": "mazaady-playwright-automation",
+  "version": "1.0.0",
+  "description": "Mazaady Test Automation Framework - Playwright + POM",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:login": "npx playwright test tests/login/",
+    "test:product": "npx playwright test tests/product/",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://staging.mazaady.com/en",
+    "trace": "npx playwright show-trace"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "pom",
+    "mazaady"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.2",
+    "dotenv": "^16.6.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Test Results & Reports
+test-results/
+playwright-report/
+blob-report/
+
+# Environment files (contain credentials)
+.env
+.env.local
+.env.staging
+.env.production
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+*.log
+npm-debug.log*
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
