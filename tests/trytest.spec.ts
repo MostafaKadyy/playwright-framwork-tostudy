@@ -7,6 +7,6 @@ await expect.soft(page).toHaveURL(/google/i);
 
 let optins : Array <String>;
 await page.locator('#multi-select').selectOption([{value:'California'},{value:'Florida'},{value:'New York'}]);
-console.log(await page.locator('#multi-select option:checked').allTextContents());
+//console.log(await page.locator('#multi-select option:checked').allTextContents());
 
 });

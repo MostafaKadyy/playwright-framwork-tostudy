@@ -30,7 +30,7 @@ export const PRODUCT_USER = {
  * Matches the flow recorded via Playwright Codegen.
  */
 export const AUCTION_PRODUCT: AuctionProductData = {
-  name: 'bame of the product',
+  name: 'name of the product',
   quantity: 20,
   unit: 'Piece',
   description: 'description of the product',
